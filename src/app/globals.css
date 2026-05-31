@@ -1,4 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap');
 
 /* ── Reset & base ─────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -101,7 +101,7 @@ body { background: #0C0C0E; }
 /* Portrait panel */
 .giri-hero__img-panel {
   position: absolute; right: 0; top: 0; bottom: 0; width: 52%;
-  background-image: url('/photo-portrait.jpg');
+  background-image: url('/portfolio_demo_2/images/portrait.jpg');
   background-size: cover; background-position: top center;
   z-index: 0;
 }
@@ -168,7 +168,7 @@ body { background: #0C0C0E; }
 }
 .giri-philosophy__bg {
   position: absolute; inset: 0;
-  background-image: url('/photo-temple.jpg');
+  background-image: url('/portfolio_demo_2/images/temple.jpg');
   background-size: cover; background-position: center;
   z-index: 0;
 }
@@ -188,7 +188,7 @@ body { background: #0C0C0E; }
 }
 .giri-evidence__bg {
   position: absolute; inset: 0;
-  background-image: url('/photo-road.jpg');
+  background-image: url('/portfolio_demo_2/images/road.jpg');
   background-size: cover; background-position: center;
   opacity: 0.1; z-index: 0;
 }
@@ -211,7 +211,7 @@ body { background: #0C0C0E; }
 }
 .giri-contact__bg {
   position: absolute; inset: 0;
-  background-image: url('/photo-street.jpg');
+  background-image: url('/portfolio_demo_2/images/street.jpg');
   background-size: cover; background-position: center;
   opacity: 0.13; z-index: 0;
 }
